@@ -1,6 +1,6 @@
 # Overview
 This document describes the functionality and structure of the Two Vault Peg Stabletoken system. This system allows users to utilize any participating ERC20 token as collateral for minting stable tokens associated with that particular ERC20 token. 
-#Background
+# Background
 The Two Vault Peg Stabletoken System operates under the premise that a stable asset may be issued when a sufficient quantity of a potentially volatile asset is locked up, or over-collateralized according to a regularly updated oracle value. This over-collateralization model utilizes a safety margin, or liquidation threshold,  which allows the collateral to be claimed by other users in the case that the liquidation threshold is passed. These mechanisms allow the system to ensure that every stable token, or debt token is backed by more value in collateral than they are valued at, while allowing any actor to profit by enforcing the safety margins.
 # Structure
 The Two Vault Peg Stabletoken System consists of a series of contracts which are associated with a single Token/Stabletoken pair. The remainder of this section describes each of the main features in regards to a single Token/Stabletoken pair.
