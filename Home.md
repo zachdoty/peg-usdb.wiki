@@ -1,1 +1,1 @@
-Welcome to the peg-busd wiki!
+Welcome to the Peg USDB Wiki!
